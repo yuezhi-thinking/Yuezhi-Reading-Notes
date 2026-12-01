@@ -1,5 +1,5 @@
 以下是常见思维模式的示例：
-
+https://huggingface.co/learn/agents-course/zh-CN/unit1/thoughts 
 | **思维类型** | **示例** |
 | :--- | :--- |
 | Planning（规划） | “I need to break this task into three steps: 1) gather data, 2) analyze trends, 3) generate report”（“我需要将任务分解为三步：1）收集数据 2）分析趋势 3）生成报告”） |
